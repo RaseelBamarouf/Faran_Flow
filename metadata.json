@@ -1,0 +1,6 @@
+{
+  "name": "Jibal Faran Project Management System",
+  "description": "Enterprise frontend prototype for Jibal Faran Engineering and Professional Consulting Company — Arabic-first RTL project lifecycle, tasks, timeline, and document management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
